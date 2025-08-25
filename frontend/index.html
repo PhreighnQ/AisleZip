@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GroceryOptima - Multi-Store Shopping Optimization</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🛒 GroceryOptima</h1>
+            <p>Find the most efficient places to buy your groceries</p>
+        </header>
+
+        <main>
+            <!-- Grocery List Input Section -->
+            <section class="input-section">
+                <h2>Enter Your Grocery List</h2>
+                <div class="grocery-input">
+                    <textarea 
+                        id="groceryList" 
+                        placeholder="Enter your grocery items, one per line or separated by commas...&#10;&#10;Example:&#10;Milk, Bread, Eggs&#10;Chicken Breast&#10;Bananas, Apples&#10;Pasta, Tomato Sauce"
+                        rows="8"
+                    ></textarea>
+                </div>
+            </section>
+
+            <!-- Preferences Section -->
+            <section class="preferences-section">
+                <h2>Optimization Preferences</h2>
+                <div class="preferences-grid">
+                    <div class="preference-item">
+                        <label for="maxStores">Maximum Stores:</label>
+                        <input type="range" id="maxStores" min="1" max="5" value="3" class="slider">
+                        <span id="maxStoresValue">3</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="maxDistance">Maximum Distance (miles):</label>
+                        <input type="range" id="maxDistance" min="5" max="50" value="25" class="slider">
+                        <span id="maxDistanceValue">25</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="optimizationType">Optimize for:</label>
+                        <select id="optimizationType">
+                            <option value="cost">Cost (Lowest Total Price)</option>
+                            <option value="time">Time (Fastest Trip)</option>
+                            <option value="balanced">Balanced (Cost vs Time)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="fuelCost">Fuel Cost per Mile ($):</label>
+                        <input type="number" id="fuelCost" min="0.10" max="1.00" step="0.05" value="0.15">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Action Buttons -->
+            <section class="actions-section">
+                <button id="optimizeBtn" class="primary-btn">🚀 Optimize Shopping Trip</button>
+                <button id="clearBtn" class="secondary-btn">Clear All</button>
+            </section>
+
+            <!-- Results Section -->
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Optimization Results</h2>
+                
+                <!-- Summary Cards -->
+                <div class="summary-cards">
+                    <div class="summary-card">
+                        <h3>Total Cost</h3>
+                        <p id="totalCost">$0.00</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Total Time</h3>
+                        <p id="totalTime">0 min</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Fuel Cost</h3>
+                        <p id="fuelCostTotal">$0.00</p>
+                    </div>
+                    <div class="summary-card">
+                        <h3>Savings vs Single Store</h3>
+                        <p id="savings">$0.00</p>
+                    </div>
+                </div>
+
+                <!-- Store Breakdown -->
+                <div class="store-breakdown">
+                    <h3>Store-by-Store Breakdown</h3>
+                    <div id="storeBreakdown"></div>
+                </div>
+
+                <!-- Route Information -->
+                <div id="routeInfo" class="route-info">
+                    <!-- Route information will be displayed here -->
+                </div>
+
+                <!-- Simple Map Visualization -->
+                <div id="mapVisualization" class="map-visualization" style="display: none;">
+                    <h3>Store Locations</h3>
+                    <div class="map-container">
+                        <div class="map-grid">
+                            <!-- Store markers will be dynamically added here -->
+                        </div>
+                        <div class="map-legend">
+                            <div class="legend-item">
+                                <span class="legend-marker start"></span>
+                                <span>Start/End Point (Rockford Center)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-marker store"></span>
+                                <span>Store Location</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-marker route"></span>
+                                <span>Optimized Route</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Loading Indicator -->
+            <div id="loadingIndicator" class="loading" style="display: none;">
+                <div class="spinner"></div>
+                <p>Optimizing your shopping trip...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>GroceryOptima MVP - Built in 10 hours 🚀</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

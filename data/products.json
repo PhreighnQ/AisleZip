@@ -1,0 +1,342 @@
+{
+  "products": [
+    {
+      "id": "milk-1",
+      "name": "Milk",
+      "category": "Dairy",
+      "brand": "Generic",
+      "size": "1 Gallon",
+      "basePrice": 3.99,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.98,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.85,
+        "fresh-thyme-1": 0.80,
+        "save-a-lot-1": 0.70,
+        "dollar-general-1": 0.60,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.15,
+      "substitutions": ["almond-milk", "soy-milk", "oat-milk"]
+    },
+    {
+      "id": "bread-1",
+      "name": "Bread",
+      "category": "Bakery",
+      "brand": "Generic",
+      "size": "1 Loaf",
+      "basePrice": 2.49,
+      "availability": {
+        "walmart-1": 0.98,
+        "meijer-1": 0.95,
+        "jewel-osco-1": 0.92,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.90,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.75,
+        "dollar-general-1": 0.80,
+        "target-1": 0.94,
+        "hy-vee-1": 0.90
+      },
+      "priceVariation": 0.20,
+      "substitutions": ["whole-wheat-bread", "rye-bread", "sourdough-bread"]
+    },
+    {
+      "id": "eggs-1",
+      "name": "Eggs",
+      "category": "Dairy",
+      "brand": "Generic",
+      "size": "12 Count",
+      "basePrice": 3.49,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.98,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.75,
+        "dollar-general-1": 0.70,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.25,
+      "substitutions": ["organic-eggs", "free-range-eggs"]
+    },
+    {
+      "id": "chicken-breast-1",
+      "name": "Chicken Breast",
+      "category": "Meat",
+      "brand": "Generic",
+      "size": "1 lb",
+      "basePrice": 4.99,
+      "availability": {
+        "walmart-1": 0.90,
+        "meijer-1": 0.95,
+        "jewel-osco-1": 0.88,
+        "woodmans-1": 0.98,
+        "aldi-1": 0.85,
+        "fresh-thyme-1": 0.92,
+        "save-a-lot-1": 0.80,
+        "dollar-general-1": 0.65,
+        "target-1": 0.90,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.30,
+      "substitutions": ["chicken-thighs", "ground-chicken", "turkey-breast"]
+    },
+    {
+      "id": "bananas-1",
+      "name": "Bananas",
+      "category": "Produce",
+      "brand": "Generic",
+      "size": "1 lb",
+      "basePrice": 0.59,
+      "availability": {
+        "walmart-1": 0.98,
+        "meijer-1": 0.95,
+        "jewel-osco-1": 0.92,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.90,
+        "fresh-thyme-1": 0.95,
+        "save-a-lot-1": 0.85,
+        "dollar-general-1": 0.80,
+        "target-1": 0.94,
+        "hy-vee-1": 0.90
+      },
+      "priceVariation": 0.10,
+      "substitutions": ["apples", "oranges", "pears"]
+    },
+    {
+      "id": "apples-1",
+      "name": "Apples",
+      "category": "Produce",
+      "brand": "Generic",
+      "size": "1 lb",
+      "basePrice": 1.99,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.92,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.98,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.95,
+        "save-a-lot-1": 0.80,
+        "dollar-general-1": 0.75,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.20,
+      "substitutions": ["bananas", "oranges", "pears"]
+    },
+    {
+      "id": "pasta-1",
+      "name": "Pasta",
+      "category": "Pantry",
+      "brand": "Generic",
+      "size": "16 oz",
+      "basePrice": 1.29,
+      "availability": {
+        "walmart-1": 0.98,
+        "meijer-1": 0.95,
+        "jewel-osco-1": 0.92,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.90,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.88,
+        "dollar-general-1": 0.85,
+        "target-1": 0.94,
+        "hy-vee-1": 0.90
+      },
+      "priceVariation": 0.15,
+      "substitutions": ["rice", "quinoa", "couscous"]
+    },
+    {
+      "id": "tomato-sauce-1",
+      "name": "Tomato Sauce",
+      "category": "Pantry",
+      "brand": "Generic",
+      "size": "15 oz",
+      "basePrice": 1.49,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.92,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.98,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.85,
+        "dollar-general-1": 0.80,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.20,
+      "substitutions": ["crushed-tomatoes", "tomato-paste", "marinara-sauce"]
+    },
+    {
+      "id": "cheese-1",
+      "name": "Cheese",
+      "category": "Dairy",
+      "brand": "Generic",
+      "size": "8 oz",
+      "basePrice": 2.99,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.98,
+        "jewel-osco-1": 0.92,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.90,
+        "fresh-thyme-1": 0.88,
+        "save-a-lot-1": 0.80,
+        "dollar-general-1": 0.75,
+        "target-1": 0.94,
+        "hy-vee-1": 0.90
+      },
+      "priceVariation": 0.25,
+      "substitutions": ["cheddar-cheese", "mozzarella-cheese", "swiss-cheese"]
+    },
+    {
+      "id": "yogurt-1",
+      "name": "Yogurt",
+      "category": "Dairy",
+      "brand": "Generic",
+      "size": "6 oz",
+      "basePrice": 0.99,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.98,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.92,
+        "save-a-lot-1": 0.80,
+        "dollar-general-1": 0.75,
+        "target-1": 0.94,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.20,
+      "substitutions": ["greek-yogurt", "cottage-cheese", "kefir"]
+    },
+    {
+      "id": "cereal-1",
+      "name": "Cereal",
+      "category": "Breakfast",
+      "brand": "Generic",
+      "size": "12 oz",
+      "basePrice": 3.49,
+      "availability": {
+        "walmart-1": 0.98,
+        "meijer-1": 0.95,
+        "jewel-osco-1": 0.92,
+        "woodmans-1": 0.99,
+        "aldi-1": 0.90,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.88,
+        "dollar-general-1": 0.85,
+        "target-1": 0.94,
+        "hy-vee-1": 0.90
+      },
+      "priceVariation": 0.30,
+      "substitutions": ["oatmeal", "granola", "muesli"]
+    },
+    {
+      "id": "peanut-butter-1",
+      "name": "Peanut Butter",
+      "category": "Pantry",
+      "brand": "Generic",
+      "size": "16 oz",
+      "basePrice": 2.49,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.92,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.98,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.85,
+        "save-a-lot-1": 0.85,
+        "dollar-general-1": 0.80,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.25,
+      "substitutions": ["almond-butter", "cashew-butter", "sunflower-butter"]
+    },
+    {
+      "id": "lettuce-1",
+      "name": "Lettuce",
+      "category": "Produce",
+      "brand": "Generic",
+      "size": "1 head",
+      "basePrice": 1.49,
+      "availability": {
+        "walmart-1": 0.90,
+        "meijer-1": 0.92,
+        "jewel-osco-1": 0.88,
+        "woodmans-1": 0.95,
+        "aldi-1": 0.85,
+        "fresh-thyme-1": 0.98,
+        "save-a-lot-1": 0.80,
+        "dollar-general-1": 0.75,
+        "target-1": 0.90,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.20,
+      "substitutions": ["spinach", "kale", "mixed-greens"]
+    },
+    {
+      "id": "tomatoes-1",
+      "name": "Tomatoes",
+      "category": "Produce",
+      "brand": "Generic",
+      "size": "1 lb",
+      "basePrice": 2.99,
+      "availability": {
+        "walmart-1": 0.88,
+        "meijer-1": 0.90,
+        "jewel-osco-1": 0.85,
+        "woodmans-1": 0.95,
+        "aldi-1": 0.80,
+        "fresh-thyme-1": 0.98,
+        "save-a-lot-1": 0.75,
+        "dollar-general-1": 0.70,
+        "target-1": 0.88,
+        "hy-vee-1": 0.85
+      },
+      "priceVariation": 0.25,
+      "substitutions": ["cherry-tomatoes", "roma-tomatoes", "grape-tomatoes"]
+    },
+    {
+      "id": "onions-1",
+      "name": "Onions",
+      "category": "Produce",
+      "brand": "Generic",
+      "size": "1 lb",
+      "basePrice": 1.29,
+      "availability": {
+        "walmart-1": 0.95,
+        "meijer-1": 0.92,
+        "jewel-osco-1": 0.90,
+        "woodmans-1": 0.98,
+        "aldi-1": 0.88,
+        "fresh-thyme-1": 0.95,
+        "save-a-lot-1": 0.85,
+        "dollar-general-1": 0.80,
+        "target-1": 0.92,
+        "hy-vee-1": 0.88
+      },
+      "priceVariation": 0.15,
+      "substitutions": ["yellow-onions", "red-onions", "white-onions"]
+    }
+  ],
+  "metadata": {
+    "totalProducts": 20,
+    "categories": ["Dairy", "Bakery", "Meat", "Produce", "Pantry", "Breakfast"],
+    "lastUpdated": "2025-01-25",
+    "priceNotes": "Base prices represent average market prices. Actual prices vary by store based on price index.",
+    "availabilityNotes": "Availability represents probability (0.0-1.0) of finding the product at each store.",
+    "substitutionNotes": "Products can be substituted with alternatives if the original is unavailable."
+  }
+}

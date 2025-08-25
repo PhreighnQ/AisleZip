@@ -1,0 +1,297 @@
+{
+  "stores": [
+    {
+      "id": "walmart-1",
+      "name": "Walmart Supercenter",
+      "chain": "Walmart",
+      "address": "3849 N Perryville Rd, Rockford, IL 61114",
+      "coordinates": {
+        "lat": 42.2934,
+        "lng": -88.9876
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "23:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 5.99,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "large",
+        "organic": true,
+        "international": true,
+        "pharmacy": true
+      },
+      "avgPriceIndex": 0.85,
+      "avgShoppingTime": 45
+    },
+    {
+      "id": "meijer-1",
+      "name": "Meijer",
+      "chain": "Meijer",
+      "address": "6565 E State St, Rockford, IL 61108",
+      "coordinates": {
+        "lat": 42.2678,
+        "lng": -88.9456
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "24:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 6.99,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "large",
+        "organic": true,
+        "international": false,
+        "pharmacy": true
+      },
+      "avgPriceIndex": 0.90,
+      "avgShoppingTime": 40
+    },
+    {
+      "id": "jewel-osco-1",
+      "name": "Jewel-Osco",
+      "chain": "Jewel-Osco",
+      "address": "1710 N Alpine Rd, Rockford, IL 61107",
+      "coordinates": {
+        "lat": 42.3012,
+        "lng": -89.0234
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "23:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 7.99,
+        "pickup": 2.99
+      },
+      "characteristics": {
+        "size": "medium",
+        "organic": true,
+        "international": false,
+        "pharmacy": true
+      },
+      "avgPriceIndex": 1.05,
+      "avgShoppingTime": 30
+    },
+    {
+      "id": "woodmans-1",
+      "name": "Woodman's Food Market",
+      "chain": "Woodman's",
+      "address": "3155 N Main St, Rockford, IL 61103",
+      "coordinates": {
+        "lat": 42.2789,
+        "lng": -89.0567
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "23:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 0.00,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "large",
+        "organic": true,
+        "international": true,
+        "pharmacy": false
+      },
+      "avgPriceIndex": 0.75,
+      "avgShoppingTime": 60
+    },
+    {
+      "id": "aldi-1",
+      "name": "ALDI",
+      "chain": "ALDI",
+      "address": "1234 S Alpine Rd, Rockford, IL 61108",
+      "coordinates": {
+        "lat": 42.2456,
+        "lng": -89.0123
+      },
+      "hours": {
+        "open": "09:00",
+        "close": "21:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 0.00,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "small",
+        "organic": true,
+        "international": false,
+        "pharmacy": false
+      },
+      "avgPriceIndex": 0.70,
+      "avgShoppingTime": 25
+    },
+    {
+      "id": "fresh-thyme-1",
+      "name": "Fresh Thyme Market",
+      "chain": "Fresh Thyme",
+      "address": "5678 E State St, Rockford, IL 61108",
+      "coordinates": {
+        "lat": 42.2890,
+        "lng": -88.9234
+      },
+      "hours": {
+        "open": "07:00",
+        "close": "22:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 8.99,
+        "pickup": 3.99
+      },
+      "characteristics": {
+        "size": "medium",
+        "organic": true,
+        "international": false,
+        "pharmacy": false
+      },
+      "avgPriceIndex": 1.20,
+      "avgShoppingTime": 35
+    },
+    {
+      "id": "save-a-lot-1",
+      "name": "Save-A-Lot",
+      "chain": "Save-A-Lot",
+      "address": "901 W State St, Rockford, IL 61102",
+      "coordinates": {
+        "lat": 42.2678,
+        "lng": -89.0789
+      },
+      "hours": {
+        "open": "08:00",
+        "close": "22:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 0.00,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "small",
+        "organic": false,
+        "international": false,
+        "pharmacy": false
+      },
+      "avgPriceIndex": 0.65,
+      "avgShoppingTime": 20
+    },
+    {
+      "id": "dollar-general-1",
+      "name": "Dollar General Market",
+      "chain": "Dollar General",
+      "address": "2345 N 2nd St, Rockford, IL 61107",
+      "coordinates": {
+        "lat": 42.3123,
+        "lng": -89.0456
+      },
+      "hours": {
+        "open": "07:00",
+        "close": "22:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 0.00,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "small",
+        "organic": false,
+        "international": false,
+        "pharmacy": false
+      },
+      "avgPriceIndex": 0.80,
+      "avgShoppingTime": 15
+    },
+    {
+      "id": "target-1",
+      "name": "Target",
+      "chain": "Target",
+      "address": "7890 E State St, Rockford, IL 61108",
+      "coordinates": {
+        "lat": 42.3012,
+        "lng": -88.9123
+      },
+      "hours": {
+        "open": "08:00",
+        "close": "22:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 9.99,
+        "pickup": 0.00
+      },
+      "characteristics": {
+        "size": "large",
+        "organic": true,
+        "international": false,
+        "pharmacy": true
+      },
+      "avgPriceIndex": 0.95,
+      "avgShoppingTime": 35
+    },
+    {
+      "id": "hy-vee-1",
+      "name": "Hy-Vee",
+      "chain": "Hy-Vee",
+      "address": "3456 W Riverside Blvd, Rockford, IL 61101",
+      "coordinates": {
+        "lat": 42.2567,
+        "lng": -89.0890
+      },
+      "hours": {
+        "open": "06:00",
+        "close": "24:00",
+        "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+      },
+      "fees": {
+        "membership": false,
+        "delivery": 6.99,
+        "pickup": 2.99
+      },
+      "characteristics": {
+        "size": "large",
+        "organic": true,
+        "international": false,
+        "pharmacy": true
+      },
+      "avgPriceIndex": 1.10,
+      "avgShoppingTime": 40
+    }
+  ],
+  "metadata": {
+    "totalStores": 10,
+    "area": "Rockford, IL",
+    "lastUpdated": "2025-01-25",
+    "priceIndexNotes": "Price index relative to average grocery prices (1.0 = average, <1.0 = cheaper, >1.0 = more expensive)",
+    "coordinates": {
+      "center": {
+        "lat": 42.2833,
+        "lng": -89.0000
+      },
+      "description": "Coordinates represent approximate store locations in Rockford, IL area"
+    }
+  }
+}
