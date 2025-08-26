@@ -7,6 +7,9 @@
       "brand": "Generic",
       "size": "1 Gallon",
       "basePrice": 3.99,
+      "popularity": 95,
+      "synonyms": ["dairy milk", "fresh milk", "whole milk", "skim milk"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.98,
@@ -20,7 +23,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.15,
-      "substitutions": ["almond-milk", "soy-milk", "oat-milk"]
+      "substitutions": ["almond-milk", "soy-milk", "oat-milk"],
+      "dietary": {
+        "glutenFree": false,
+        "vegan": false,
+        "vegetarian": true,
+        "dairyFree": false,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "bread-1",
@@ -29,6 +40,9 @@
       "brand": "Generic",
       "size": "1 Loaf",
       "basePrice": 2.49,
+      "popularity": 88,
+      "synonyms": ["loaf", "sandwich bread", "whole wheat bread", "rye bread"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.98,
         "meijer-1": 0.95,
@@ -42,7 +56,15 @@
         "hy-vee-1": 0.90
       },
       "priceVariation": 0.20,
-      "substitutions": ["whole-wheat-bread", "rye-bread", "sourdough-bread"]
+      "substitutions": ["whole-wheat-bread", "rye-bread", "sourdough-bread"],
+      "dietary": {
+        "glutenFree": false,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "eggs-1",
@@ -51,6 +73,9 @@
       "brand": "Generic",
       "size": "12 Count",
       "basePrice": 3.49,
+      "popularity": 92,
+      "synonyms": ["chicken eggs", "farm eggs", "organic eggs", "free range eggs"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.98,
@@ -64,7 +89,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.25,
-      "substitutions": ["organic-eggs", "free-range-eggs"]
+      "substitutions": ["organic-eggs", "free-range-eggs"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": false,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "chicken-breast-1",
@@ -73,6 +106,9 @@
       "brand": "Generic",
       "size": "1 lb",
       "basePrice": 4.99,
+      "popularity": 90,
+      "synonyms": ["chicken", "breast", "poultry", "white meat"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.90,
         "meijer-1": 0.95,
@@ -86,7 +122,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.30,
-      "substitutions": ["chicken-thighs", "ground-chicken", "turkey-breast"]
+      "substitutions": ["chicken-thighs", "ground-chicken", "turkey-breast"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": false,
+        "vegetarian": false,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "bananas-1",
@@ -95,6 +139,9 @@
       "brand": "Generic",
       "size": "1 lb",
       "basePrice": 0.59,
+      "popularity": 98,
+      "synonyms": ["banana", "yellow bananas", "fresh bananas", "organic bananas"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.98,
         "meijer-1": 0.95,
@@ -108,7 +155,15 @@
         "hy-vee-1": 0.90
       },
       "priceVariation": 0.10,
-      "substitutions": ["apples", "oranges", "pears"]
+      "substitutions": ["apples", "oranges", "pears"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "apples-1",
@@ -117,6 +172,9 @@
       "brand": "Generic",
       "size": "1 lb",
       "basePrice": 1.99,
+      "popularity": 85,
+      "synonyms": ["apple", "red apples", "green apples", "fresh apples"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.92,
@@ -130,7 +188,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.20,
-      "substitutions": ["bananas", "oranges", "pears"]
+      "substitutions": ["bananas", "oranges", "pears"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "pasta-1",
@@ -139,6 +205,9 @@
       "brand": "Generic",
       "size": "16 oz",
       "basePrice": 1.29,
+      "popularity": 78,
+      "synonyms": ["noodles", "spaghetti", "penne", "macaroni"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.98,
         "meijer-1": 0.95,
@@ -152,7 +221,15 @@
         "hy-vee-1": 0.90
       },
       "priceVariation": 0.15,
-      "substitutions": ["rice", "quinoa", "couscous"]
+      "substitutions": ["rice", "quinoa", "couscous"],
+      "dietary": {
+        "glutenFree": false,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "tomato-sauce-1",
@@ -161,6 +238,9 @@
       "brand": "Generic",
       "size": "15 oz",
       "basePrice": 1.49,
+      "popularity": 72,
+      "synonyms": ["pasta sauce", "marinara", "tomato paste", "crushed tomatoes"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.92,
@@ -174,7 +254,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.20,
-      "substitutions": ["crushed-tomatoes", "tomato-paste", "marinara-sauce"]
+      "substitutions": ["crushed-tomatoes", "tomato-paste", "marinara-sauce"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "cheese-1",
@@ -183,6 +271,9 @@
       "brand": "Generic",
       "size": "8 oz",
       "basePrice": 2.99,
+      "popularity": 87,
+      "synonyms": ["cheddar", "mozzarella", "swiss", "american cheese"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.98,
@@ -196,7 +287,15 @@
         "hy-vee-1": 0.90
       },
       "priceVariation": 0.25,
-      "substitutions": ["cheddar-cheese", "mozzarella-cheese", "swiss-cheese"]
+      "substitutions": ["cheddar-cheese", "mozzarella-cheese", "swiss-cheese"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": false,
+        "vegetarian": true,
+        "dairyFree": false,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "yogurt-1",
@@ -205,6 +304,9 @@
       "brand": "Generic",
       "size": "6 oz",
       "basePrice": 0.99,
+      "popularity": 82,
+      "synonyms": ["greek yogurt", "plain yogurt", "vanilla yogurt", "fruit yogurt"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.98,
@@ -218,7 +320,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.20,
-      "substitutions": ["greek-yogurt", "cottage-cheese", "kefir"]
+      "substitutions": ["greek-yogurt", "cottage-cheese", "kefir"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": false,
+        "vegetarian": true,
+        "dairyFree": false,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "cereal-1",
@@ -227,6 +337,9 @@
       "brand": "Generic",
       "size": "12 oz",
       "basePrice": 3.49,
+      "popularity": 75,
+      "synonyms": ["breakfast cereal", "cold cereal", "oatmeal", "granola"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.98,
         "meijer-1": 0.95,
@@ -240,7 +353,15 @@
         "hy-vee-1": 0.90
       },
       "priceVariation": 0.30,
-      "substitutions": ["oatmeal", "granola", "muesli"]
+      "substitutions": ["oatmeal", "granola", "muesli"],
+      "dietary": {
+        "glutenFree": false,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "peanut-butter-1",
@@ -249,6 +370,9 @@
       "brand": "Generic",
       "size": "16 oz",
       "basePrice": 2.49,
+      "popularity": 80,
+      "synonyms": ["peanut butter", "pb", "nut butter", "almond butter"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.92,
@@ -262,7 +386,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.25,
-      "substitutions": ["almond-butter", "cashew-butter", "sunflower-butter"]
+      "substitutions": ["almond-butter", "cashew-butter", "sunflower-butter"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "lettuce-1",
@@ -271,6 +403,9 @@
       "brand": "Generic",
       "size": "1 head",
       "basePrice": 1.49,
+      "popularity": 70,
+      "synonyms": ["iceberg lettuce", "romaine lettuce", "leaf lettuce", "mixed greens"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.90,
         "meijer-1": 0.92,
@@ -284,7 +419,15 @@
         "hy-vee-1": 0.88
       },
       "priceVariation": 0.20,
-      "substitutions": ["spinach", "kale", "mixed-greens"]
+      "substitutions": ["spinach", "kale", "mixed-greens"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "tomatoes-1",
@@ -293,6 +436,9 @@
       "brand": "Generic",
       "size": "1 lb",
       "basePrice": 2.99,
+      "popularity": 68,
+      "synonyms": ["tomato", "cherry tomatoes", "roma tomatoes", "grape tomatoes"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.88,
         "meijer-1": 0.90,
@@ -306,7 +452,15 @@
         "hy-vee-1": 0.85
       },
       "priceVariation": 0.25,
-      "substitutions": ["cherry-tomatoes", "roma-tomatoes", "grape-tomatoes"]
+      "substitutions": ["cherry-tomatoes", "roma-tomatoes", "grape-tomatoes"],
+      "dietary": {
+        "glutenFree": true,
+        "vegan": true,
+        "vegetarian": true,
+        "dairyFree": true,
+        "organic": false,
+        "nonGMO": false
+      }
     },
     {
       "id": "onions-1",
@@ -315,6 +469,9 @@
       "brand": "Generic",
       "size": "1 lb",
       "basePrice": 1.29,
+      "popularity": 65,
+      "synonyms": ["onion", "yellow onions", "red onions", "white onions"],
+      "lastUpdated": "2025-01-25",
       "availability": {
         "walmart-1": 0.95,
         "meijer-1": 0.92,

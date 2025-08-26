@@ -1,0 +1,123 @@
+name,product_core,quantity,category,currency,walmart_price_sim,target_price_sim,traderjoes_price_sim
+"Bopika Reusable Grocery Bags with Reinforced Bottoms and Sturdy Handles in Black, 10-Pack",black,,other,USD,10.15,9.68,10.33
+"Chef Boyardee Mini Ravioli, Beef Ravioli in Pasta Sauce, Ready-to-Eat Meal, 15 oz. Can",ravioli,15 oz,other,USD,1.05,0.91,0.89
+"Chicken Helper Chicken Fried Rice Made with Real Vegetables, 7 Ounces Box",chicken,,meat_seafood,USD,1.01,1.01,0.98
+"Chicken Helper Chicken Fried Rice Made with Real Vegetables, 7 Ounces Box $1.68 24.0 ¢/oz",chicken,,meat_seafood,USD,0.96,1.08,1.03
+"Club Snack Stacks Original Crackers, Lunch Snacks, 6 Count",crackers,6 Count,pantry,USD,3.01,3.29,3.04
+"Club Snack Stacks Original Crackers, Lunch Snacks, 9 Count",crackers,9 Count,pantry,USD,4.79,5.26,4.56
+"Dave's Killer Bread PB & Chocolate Organic Snack Bites, Organic Snacks, 7.2 oz",bread,7.2 oz,bakery,USD,4.18,4.11,3.87
+"El Monterey Chicken & Cheese Flour Taquitos 44 oz, 44 Count (Frozen)",cheese,"44 oz, 44 Count",dairy_eggs,USD,13.52,15.45,13.57
+"El Monterey Steak & Cheese Flour Taquitos, 44 Count, 44 oz (Frozen)",cheese,"44 Count, 44 oz",dairy_eggs,USD,13.7,14.12,14.24
+"Foldable Shopping Cart, Folding Grocery Cart with Encrypted Mesh Bottom, 360° Swivel Wheels Lightweight Trolley for Halloween, Shopping, Grocery, Laundry, Luggage, Supermarket, Camping, Beach",cart,,other,USD,45.82,47.46,45.46
+"Foldable Utility Cart,66 Lbs Capacity Heavy Duty Shopping Basket with Wheels,Easy Storage Portable Grocery Cart for Laundry,Shopping,Black",cart,66 Lbs,other,USD,43.18,39.22,36.82
+"Folding Shopping Cart, Heavy Duty Grocery Cart with Removable Basket, 360° Rolling Laundry Cart & Lightweight Trolley for Shopping, Grocery, Laundry, Supermarket, Camping, Outdoor, Beach",cart,,other,USD,47.97,53.35,52.95
+"Folding Shopping Cart, Utility Trolley Grocery Cart with Removable Basket and Swivel Wheel, Black",cart,,other,USD,42.76,42.12,39.66
+"Fresh Banana, Each",banana,,produce,USD,0.52,0.54,0.51
+"Fresh Banana, Each $0.28 54.0 ¢/lb",banana,,produce,USD,0.48,0.52,0.49
+"Fresh Blueberries, 18 oz Container",blueberries,18 oz,produce,USD,4.04,4.33,3.98
+"Fresh Blueberries, 18 oz Container $4.98 27.7 ¢/oz",blueberries,18 oz,produce,USD,4.14,4.14,4.0
+"Fresh Cucumber, Each",cucumber,,produce,USD,0.52,0.47,0.48
+"Fresh Cucumber, Each $0.56",cucumber,,produce,USD,0.49,0.5,0.48
+"Fresh Gourmet Dried Sweet Blueberries and Cranberries, Salad Topping, 3.5 oz",blueberries,3.5 oz,produce,USD,3.22,2.93,3.14
+"Fresh Hass Avocados, Each",avocados,,produce,USD,0.46,0.5,0.5
+"Fresh Hass Avocados, Each $0.87",avocados,,produce,USD,0.51,0.54,0.52
+"Fresh Iceberg Lettuce, Each",lettuce,,produce,USD,1.97,2.0,2.08
+"Fresh Iceberg Lettuce, Each $2.16",lettuce,,produce,USD,1.98,1.91,1.8
+"Fresh Mandarin Oranges, 3 lb Bag",oranges,3 lb,produce,USD,3.82,4.24,3.96
+"Fresh Mandarin Oranges, 3 lb Bag $4.97 $1.66/lb",oranges,3 lb,produce,USD,4.14,4.02,3.96
+"Fresh Red Baby Potatoes, 1.5 lb Bag",potatoes,1.5 lb,produce,USD,3.09,3.03,3.04
+"Fresh Red Baby Potatoes, 1.5 lb Bag $3.84 $2.56/lb",potatoes,1.5 lb,produce,USD,2.9,3.02,2.86
+"Fresh Red Banana, Each",banana,,produce,USD,0.47,0.53,0.47
+"Fresh Red Banana, Each $0.98 Was $1.58 98.0 ¢/lb",banana,,produce,USD,0.5,0.53,0.51
+"Fresh Roma Tomato, Each",tomato,,produce,USD,0.52,0.51,0.48
+"Fresh Strawberries, 1 lb Container",strawberries,1 lb,produce,USD,1.99,1.86,1.76
+"Fresh Strawberries, 1 lb Container $2.82 17.6 ¢/oz",strawberries,1 lb,produce,USD,1.87,1.94,2.02
+Fresh Sweet Corn on the Cob (1 each),cob,,other,USD,0.48,0.5,0.54
+Fresh Sweet Corn on the Cob (1 each) $0.50,cob,,other,USD,0.49,0.54,0.46
+"Fresh Whole Russet Potatoes , 5 lb Bag",potatoes,5 lb,produce,USD,2.97,2.92,2.87
+"Fresh Whole Russet Potatoes , 5 lb Bag $3.84",potatoes,5 lb,produce,USD,3.13,2.78,3.03
+"Freshness Guaranteed Fresh Chicken Drumsticks, 5 lb Bag",chicken,5 lb,meat_seafood,USD,5.06,4.97,4.39
+"Freshness Guaranteed Fresh Chicken Drumsticks, 5 lb Bag $5.46 $1.09/lb",chicken,5 lb,meat_seafood,USD,5.02,4.99,4.98
+"Frito Lay Bold Mix Chips Variety Pack, 18 Count",chips,18 Count,pantry,USD,8.01,9.01,7.71
+"Frito Lay Flavor Mix Chips Variety Pack, 1 oz, 18 Count",chips,"1 oz, 18 Count",pantry,USD,7.59,8.33,7.96
+"Frito-Lay Baked and Popped Mix Variety Pack Snack Chips, 18 Count Multipack",chips,18 Count,pantry,USD,9.61,9.72,9.04
+"Frito-Lay Baked and Popped Mix Variety Pack Snack Chips, 18 Count Multipack $9.88 Was $24.71 69.1 ¢/oz",chips,18 Count,pantry,USD,9.66,8.63,8.42
+"Frito-Lay Doritos & Cheetos Mix Variety Pack Snack Chips, 18 Count Multipack",chips,18 Count,pantry,USD,7.63,8.05,7.07
+"Frito-Lay Flamin' Hot Mix Variety Pack Snack Chips, 18 Count Multipack",chips,18 Count,pantry,USD,8.25,8.13,7.02
+"Frito-Lay Flavor Mix Variety Pack Snack Chips, 42 Count Multipack",chips,42 Count,pantry,USD,18.04,19.93,19.73
+"Frito-Lay Flavor Mix Variety Pack Snack Chips, 42 Count Multipack $19.98 47.7 ¢/oz",chips,42 Count,pantry,USD,20.9,22.89,19.17
+"Great Value Brussels Sprouts, 12 oz Bag (Frozen)",sprouts,12 oz,other,USD,0.95,0.9,1.0
+"Great Value Brussels Sprouts, 12 oz Bag (Frozen) $1.52 12.7 ¢/oz",sprouts,12 oz,other,USD,0.96,1.01,0.94
+"Great Value Frozen Broccoli Florets, 12 oz Steamable Bag",broccoli,12 oz,produce,USD,0.99,1.09,0.99
+"Great Value Frozen Broccoli Florets, 12 oz Steamable Bag $1.16 9.7 ¢/oz",broccoli,12 oz,produce,USD,0.99,0.97,0.86
+"Great Value Frozen Mixed Vegetables, 12 oz (Frozen)",vegetables,12 oz,other,USD,0.49,0.51,0.55
+"Great Value Frozen Mixed Vegetables, 12 oz (Frozen) $0.98 8.2 ¢/oz",vegetables,12 oz,other,USD,0.5,0.54,0.47
+"Great Value Fully Cooked Chicken Nuggets, 32 oz (Frozen)",chicken,32 oz,meat_seafood,USD,4.7,4.86,4.65
+"Great Value Fully Cooked Chicken Nuggets, 32 oz (Frozen) $5.97 18.7 ¢/oz",chicken,32 oz,meat_seafood,USD,5.53,4.9,5.19
+"Great Value Garlic Texas Toast, 8 Count, 11.25 oz (Frozen)",toast,"8 Count, 11.25 oz",other,USD,1.91,2.17,2.01
+"Great Value Garlic Texas Toast, 8 Count, 11.25 oz (Frozen) $2.24 19.8 ¢/oz",toast,"8 Count, 11.25 oz",other,USD,1.98,2.06,1.87
+"Great Value Large White Eggs, 12 Count",eggs,12 Count,dairy_eggs,USD,2.04,2.01,1.79
+"Great Value Large White Eggs, 12 Count $2.72 22.7 ¢/count",eggs,12 Count,dairy_eggs,USD,1.87,2.08,2.18
+"Great Value Large White Eggs, 18 Count",eggs,18 Count,dairy_eggs,USD,3.02,3.07,3.0
+"Great Value Large White Eggs, 18 Count $3.97 22.1 ¢/count",eggs,18 Count,dairy_eggs,USD,3.2,3.13,2.85
+"Great Value Milk Whole Vitamin D, Half Gallon, Plastic, Jug, 64oz",milk,64oz,dairy_eggs,USD,1.06,1.06,1.09
+"Great Value Milk Whole Vitamin D, Half Gallon, Plastic, Jug, 64oz $1.53 2.4 ¢/fl oz",milk,64oz,dairy_eggs,USD,1.01,0.96,0.88
+"Great Value Mixed Vegetables, 32 oz Bag (Frozen)",vegetables,32 oz,other,USD,2.17,2.27,1.93
+"Great Value Mixed Vegetables, 32 oz Bag (Frozen) $2.62 8.2 ¢/oz",vegetables,32 oz,other,USD,1.96,2.24,1.81
+"Great Value Pepper & Onion Blend, 20 oz (Frozen)",pepper,20 oz,pantry,USD,1.91,2.14,1.9
+"Great Value Pepper & Onion Blend, 20 oz (Frozen) $2.84 14.2 ¢/oz",pepper,20 oz,pantry,USD,2.0,2.04,2.01
+"Great Value Purified Drinking Water, 16.9 Fl. Oz., 40 Count",water,40 Count,beverages,USD,5.35,5.18,5.13
+"Great Value Purified Drinking Water, 16.9 Fl. Oz., 40 Count $5.47 0.8 ¢/fl oz",water,40 Count,beverages,USD,4.49,5.14,4.6
+"Great Value White Round Top Bread Loaf, 20 oz",bread,20 oz,bakery,USD,0.94,0.98,0.96
+"Great Value White Round Top Bread Loaf, 20 oz $1.42 7.1 ¢/oz",bread,20 oz,bakery,USD,1.05,0.95,0.98
+"Great Value Whole Vitamin D Milk, Gallon, Plastic, Jug, 128 fl oz",milk,128 fl oz,dairy_eggs,USD,1.95,2.02,2.1
+"Great Value Whole Vitamin D Milk, Gallon, Plastic, Jug, 128 fl oz $2.56 2.0 ¢/fl oz",milk,128 fl oz,dairy_eggs,USD,2.05,2.22,1.94
+"Green Bell Pepper, 1 each",pepper,,pantry,USD,0.48,0.51,0.5
+"Green Bell Pepper, 1 each $0.62",pepper,,pantry,USD,0.5,0.48,0.49
+"Hamburger Helper Cheesy Enchilada Rice, 7.5 oz Box",rice,7.5 oz,pantry,USD,1.01,1.18,1.11
+"Hamburger Helper Cheesy Enchilada Rice, 7.5 oz Box $1.68 22.4 ¢/oz",rice,7.5 oz,pantry,USD,0.96,1.01,0.88
+"Kraft Original Mac N Cheese Dinner, 7.25 oz Box, Shelf-Stable",cheese,7.25 oz,dairy_eggs,USD,0.97,1.05,1.06
+"LELE LIFE 4Pack Ultra Large Reusable Grocery Bags, Foldable Sturdy Shopping Bags with Attach Pocket, Waterproof Lightweight Reusable Tote Bag, Machine Washable, 4 Colors",bags,4Pack,other,USD,11.56,11.89,9.96
+"Lay's Snacks Mix Variety Pack, 1 oz, 18 Count",mix,"1 oz, 18 Count",other,USD,7.93,7.73,7.54
+MEDca Unisex Kids Play Supermarket Scanner Pretend Play Grocery Shop Set,set,,other,USD,85.1,91.17,76.27
+"Marketside Fresh Celery Sticks, 1.6 oz, 4 Pack",celery,"1.6 oz, 4 Pack",other,USD,0.93,1.16,0.89
+"Marketside Fresh Celery Sticks, 1.6 oz, 4 Pack $1.97 30.8 ¢/oz",celery,"1.6 oz, 4 Pack",other,USD,0.95,1.14,1.18
+"Marketside Fresh Organic Bananas, Bunch",bananas,,produce,USD,1.88,2.02,2.01
+"Marketside Fresh Organic Bananas, Bunch $2.39 78.0 ¢/lb",bananas,,produce,USD,2.17,1.94,1.93
+"Marketside Fresh Shredded Iceberg Lettuce, 8 oz, Bag",lettuce,8 oz,produce,USD,1.04,1.06,0.95
+"Ocean's Halo, 5pk Seaweed Snack, Healthy, Sea Salt, Vegan Keto Nori Chips",halo,5pk,other,USD,2.98,2.84,2.89
+"Ocean's Halo, Organic Trayless Seaweed Snack, Red Hot Chili Crunch, Vegan, No Plastic Tray, 0.14 oz",halo,0.14 oz,other,USD,0.49,0.52,0.47
+"Ocean's Halo, Organic Trayless Seaweed Snack, Thai Sweet Chili, Vegan, Shelf-Stable Nori, 0.14 oz",halo,0.14 oz,other,USD,0.51,0.55,0.5
+"Partake Classic Graham Crackers, Vegan & Gluten-Free, Shelf-Stable, Crunchy, Baked, 6.75 oz",crackers,6.75 oz,pantry,USD,4.07,4.13,3.92
+"Perdue Harvestland, Free Range, Fresh Chicken Breast Tenderloin Pieces, 0.8-1.7lb. Tray",harvestland,1.7lb,other,USD,5.78,6.29,5.84
+"Perdue Harvestland, Free Range, Fresh Chicken Breast Tenderloin Pieces, 0.8-1.7lb. Tray $6.53 $5.78/lb",harvestland,1.7lb,other,USD,6.63,6.75,6.04
+"RITZ Bits Cheese Sandwich Crackers, Snacks for Kids and Adults, Lunch Snacks, 8.8 oz",cheese,8.8 oz,dairy_eggs,USD,2.89,2.89,3.19
+"RITZ Bits Cheese Sandwich Crackers, Snacks for Kids and Adults, Lunch Snacks, 8.8 oz $3.88 44.1 ¢/oz",cheese,8.8 oz,dairy_eggs,USD,3.04,3.18,2.57
+"RITZ Bits Peanut Butter Sandwich Crackers, Snacks for Kids and Adults, Lunch Snacks, 8.8 oz",butter,8.8 oz,dairy_eggs,USD,3.14,3.17,2.71
+"RITZ Bits Peanut Butter Sandwich Crackers, Snacks for Kids and Adults, Lunch Snacks, 8.8 oz $3.88 44.1 ¢/oz",butter,8.8 oz,dairy_eggs,USD,2.93,3.14,2.95
+"RITZ Cheese Sandwich Crackers, Lunch Snacks, 20 Snack Packs (6 Crackers Per Pack)",cheese,,dairy_eggs,USD,6.9,7.17,6.74
+"RITZ Cheese Sandwich Crackers, Lunch Snacks, 20 Snack Packs (6 Crackers Per Pack) $7.98 29.6 ¢/oz",cheese,,dairy_eggs,USD,7.05,7.83,5.6
+"RITZ Fresh Stacks Original Crackers, Travel Snacks, 11.8 oz (8 Multi Snack Packs)",crackers,11.8 oz,pantry,USD,2.96,3.12,3.0
+"RITZ Fresh Stacks Original Crackers, Travel Snacks, 11.8 oz (8 Multi Snack Packs) $3.88 32.9 ¢/oz",crackers,11.8 oz,pantry,USD,2.94,2.77,3.01
+"RITZ Fresh Stacks Original Crackers, Travel Snacks, Family Size, 17.8 oz (12 Multi Snack Packs)",crackers,"Family Size, 17.8 oz",pantry,USD,4.35,3.75,4.16
+"RITZ Fresh Stacks Original Crackers, Travel Snacks, Family Size, 17.8 oz (12 Multi Snack Packs) $4.98 28.0 ¢/oz",crackers,"Family Size, 17.8 oz",pantry,USD,3.93,4.11,3.63
+"Rollback Chef Boyardee Mini Ravioli, Beef Ravioli in Pasta Sauce, Ready-to-Eat Meal, 15 oz. Can $1.00 Was $1.18 6.7 ¢/oz",ravioli,15 oz,other,USD,0.98,1.11,1.02
+"Rollback Fresh Roma Tomato, Each $0.28 Was $0.54 $1.13/lb",tomato,,produce,USD,0.54,0.55,0.51
+"Rollback Frito Lay Bold Mix Chips Variety Pack, 18 Count $8.97 Was $9.98 52.8 ¢/oz",chips,18 Count,pantry,USD,8.7,8.45,8.3
+"Rollback Frito Lay Flavor Mix Chips Variety Pack, 1 oz, 18 Count $8.97 Was $9.98 49.8 ¢/oz",chips,"1 oz, 18 Count",pantry,USD,7.88,8.27,7.45
+"Rollback Frito-Lay Doritos & Cheetos Mix Variety Pack Snack Chips, 18 Count Multipack $8.97 Was $9.98 51.0 ¢/oz",chips,18 Count,pantry,USD,8.4,7.67,8.28
+"Rollback Frito-Lay Flamin' Hot Mix Variety Pack Snack Chips, 18 Count Multipack $8.97 Was $9.98 51.6 ¢/oz",chips,18 Count,pantry,USD,7.92,8.8,8.26
+"Rollback Kraft Original Mac N Cheese Dinner, 7.25 oz Box, Shelf-Stable $1.00 Was $1.24 13.8 ¢/oz",cheese,7.25 oz,dairy_eggs,USD,1.09,1.07,0.87
+"Rollback Lay's Snacks Mix Variety Pack, 1 oz, 18 Count $8.97 Was $9.98 49.8 ¢/oz",mix,"1 oz, 18 Count",other,USD,7.97,7.68,7.55
+"Rollback Marketside Fresh Shredded Iceberg Lettuce, 8 oz, Bag $1.97 Was $2.48 24.6 ¢/oz",lettuce,8 oz,produce,USD,1.08,1.07,0.93
+"Texas Roadhouse Mini Rolls with Honey Cinnamon Glaze, 12 Count",honey,12 Count,pantry,USD,4.75,5.16,4.47
+"Texas Roadhouse Mini Rolls with Honey Cinnamon Glaze, 12 Count $5.76 41.1 ¢/oz",honey,12 Count,pantry,USD,4.83,5.24,5.3
+"The Only Bean Crunchy Dry Roasted Edamame Snacks (Sea Salt), Keto Snack Food, High Protein (11g) Healthy Snacks, Low Carb Gluten Free Office Vegan Food 100 Calorie Snack Pack, 0.9oz 10 Pack",snacks,"11g, 0.9oz, 10 Pack",other,USD,12.37,10.71,12.02
+Tripumer 2 Pcs Large Insulated Grocery Shopping Bags Reusable Bag Thermal Zipper Collapsible Tote Cooler Food Transport Hot And Cold For Groceries Food Transport Camping Purple,purple,,other,USD,11.04,11.6,12.02
+"Tyson Popcorn Chicken, 25 oz (Frozen, Fully Cooked)",chicken,25 oz,meat_seafood,USD,5.38,5.97,6.13
+"Tyson Popcorn Chicken, 25 oz (Frozen, Fully Cooked) $6.46 25.8 ¢/oz",chicken,25 oz,meat_seafood,USD,5.53,6.71,6.03
+"Tyson White Meat Spicy Breaded Chicken Patties, 23 oz (Frozen, Fully Cooked)",chicken,23 oz,meat_seafood,USD,6.25,5.97,6.22
+"Tyson White Meat Spicy Breaded Chicken Patties, 23 oz (Frozen, Fully Cooked) $6.46 28.1 ¢/oz",chicken,23 oz,meat_seafood,USD,6.32,6.26,5.98
+"Veggies Made Great Spinach Egg White Frittata, 12oz, 6ct Box (Frozen)",spinach,"12oz, 6ct",produce,USD,5.07,4.89,4.85
+"Velveeta Shells and Cheese Original Mac N Cheese Dinner, 3 ct Pack, 12 oz Boxes, Shelf-Stable",cheese,"3 ct, 12 oz",dairy_eggs,USD,6.95,7.37,7.35
+"Velveeta Shells and Cheese Original Mac N Cheese Dinner, 3 ct Pack, 12 oz Boxes, Shelf-Stable $7.47 20.8 ¢/oz",cheese,"3 ct, 12 oz",dairy_eggs,USD,6.63,7.16,7.59

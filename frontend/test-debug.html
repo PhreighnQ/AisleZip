@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Debug Test</title>
+</head>
+<body>
+    <h1>Debug Test</h1>
+    <div id="output"></div>
+    
+    <script>
+        async function testDataLoading() {
+            const output = document.getElementById('output');
+            
+            try {
+                output.innerHTML += '<p>Testing data loading...</p>';
+                
+                // Test stores.json
+                const storesResponse = await fetch('../data/stores.json');
+                output.innerHTML += `<p>Stores response: ${storesResponse.status} ${storesResponse.ok}</p>`;
+                
+                if (storesResponse.ok) {
+                    const storesData = await storesResponse.json();
+                    output.innerHTML += `<p>Stores loaded: ${storesData.stores ? storesData.stores.length : 'No stores array'}</p>`;
+                    console.log('Stores data:', storesData);
+                }
+                
+                // Test products.json
+                const productsResponse = await fetch('../data/products.json');
+                output.innerHTML += `<p>Products response: ${productsResponse.status} ${productsResponse.ok}</p>`;
+                
+                if (productsResponse.ok) {
+                    const productsData = await productsResponse.json();
+                    output.innerHTML += `<p>Products loaded: ${productsData.products ? productsData.products.length : 'No products array'}</p>`;
+                    console.log('Products data:', productsData);
+                }
+                
+            } catch (error) {
+                output.innerHTML += `<p>Error: ${error.message}</p>`;
+                console.error('Test error:', error);
+            }
+        }
+        
+        testDataLoading();
+    </script>
+</body>
+</html>

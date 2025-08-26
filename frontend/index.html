@@ -18,11 +18,366 @@
             <section class="input-section">
                 <h2>Enter Your Grocery List</h2>
                 <div class="grocery-input">
+                    <!-- Search and Autocomplete Interface -->
+                    <div class="search-interface">
+                        <h4>Search & Add Items</h4>
+                        
+                        <!-- Category Filter System -->
+                        <div class="category-filter-system">
+                            <h3>Filter by Category</h3>
+                            <button class="clear-all-btn" onclick="clearCategoryFilter()">Clear All</button>
+                            <div class="category-buttons" id="categoryButtons">
+                                <!-- Category buttons will be populated here -->
+                            </div>
+                        </div>
+
+                        <!-- Advanced Search Filters -->
+                        <div class="advanced-filters">
+                            <h3>Advanced Filters</h3>
+                            <div class="filter-row">
+                                <div class="filter-group">
+                                    <label for="priceRangeMin">Price Range:</label>
+                                    <div class="price-inputs">
+                                        <input type="number" id="priceRangeMin" placeholder="Min" step="0.01" min="0">
+                                        <span>-</span>
+                                        <input type="number" id="priceRangeMax" placeholder="Max" step="0.01" min="0">
+                                    </div>
+                                </div>
+                                
+                                <div class="filter-group">
+                                    <label for="brandFilter">Brand:</label>
+                                    <select id="brandFilter">
+                                        <option value="all">All Brands</option>
+                                        <!-- Brand options will be populated here -->
+                                    </select>
+                                </div>
+                                
+                                <div class="filter-group">
+                                    <label for="availabilityFilter">Availability:</label>
+                                    <select id="availabilityFilter">
+                                        <option value="all">All Items</option>
+                                        <option value="in_stock">In Stock</option>
+                                        <option value="limited">Limited Stock</option>
+                                        <option value="out_of_stock">Out of Stock</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <!-- Dietary Filters -->
+                            <div class="filter-row">
+                                <div class="filter-group">
+                                    <label>Dietary Restrictions:</label>
+                                    <div class="dietary-filters">
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="glutenFreeFilter">
+                                            <span>Gluten-Free</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="veganFilter">
+                                            <span>Vegan</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="vegetarianFilter">
+                                            <span>Vegetarian</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="dairyFreeFilter">
+                                            <span>Dairy-Free</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="organicFilter">
+                                            <span>Organic</span>
+                                        </label>
+                                        <label class="checkbox-label">
+                                            <input type="checkbox" id="nonGMOFilter">
+                                            <span>Non-GMO</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="filter-actions">
+                                <button class="apply-filters-btn" onclick="applyAdvancedFilters()">Apply Filters</button>
+                                <button class="clear-filters-btn" onclick="clearAdvancedFilters()">Clear All Filters</button>
+                            </div>
+                            
+                            <div class="filter-stats" id="filterStats">
+                                <!-- Filter statistics will be displayed here -->
+                            </div>
+                        </div>
+
+                        <!-- Search Input -->
+                        <div class="search-container">
+                            <input 
+                                type="text" 
+                                id="itemSearch" 
+                                placeholder="Search for grocery items..."
+                                autocomplete="off"
+                            >
+                            <button type="button" id="addItemBtn" class="btn">Add Item</button>
+                        </div>
+                        
+                        <!-- Autocomplete Dropdown -->
+                        <div id="autocompleteDropdown" class="autocomplete-dropdown" style="display: none;">
+                            <!-- Suggestions will be populated here -->
+                        </div>
+                        
+                        <!-- Search History and Popular Items -->
+                        <div class="search-suggestions">
+                            <div class="suggestion-section">
+                                <h5>Recent Searches</h5>
+                                <div id="searchHistory" class="search-history-tags">
+                                    <!-- Search history tags will be populated here -->
+                                </div>
+                            </div>
+                            <div class="suggestion-section">
+                                <h5>Popular Items</h5>
+                                <div id="popularItems" class="popular-items-tags">
+                                    <!-- Popular items will be populated here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
                     <textarea 
                         id="groceryList" 
                         placeholder="Enter your grocery items, one per line or separated by commas...&#10;&#10;Example:&#10;Milk, Bread, Eggs&#10;Chicken Breast&#10;Bananas, Apples&#10;Pasta, Tomato Sauce"
                         rows="8"
                     ></textarea>
+                </div>
+                
+                <!-- List Management UI -->
+                <div class="list-management">
+                    <h3>Save & Load Lists</h3>
+                    <div class="list-controls">
+                        <div class="list-input-group">
+                            <input type="text" id="listName" placeholder="Enter list name" maxlength="50">
+                            <div class="list-metadata">
+                                <div class="metadata-item">
+                                    <label for="listCategory">Category:</label>
+                                    <select id="listCategory" class="list-category-select">
+                                        <option value="">Auto-categorize</option>
+                                        <option value="weekly">Weekly</option>
+                                        <option value="monthly">Monthly</option>
+                                        <option value="party">Party</option>
+                                        <option value="holiday">Holiday</option>
+                                        <option value="work">Work</option>
+                                        <option value="home">Home</option>
+                                        <option value="travel">Travel</option>
+                                        <option value="special">Special</option>
+                                    </select>
+                                </div>
+                                <div class="metadata-item">
+                                    <label for="listTags">Tags:</label>
+                                    <input type="text" id="listTags" placeholder="Tags (comma separated)" maxlength="100">
+                                </div>
+                            </div>
+                            <button id="saveListBtn" class="secondary-btn">💾 Save List</button>
+                        </div>
+                        <div class="list-actions">
+                            <button id="loadListBtn" class="secondary-btn" disabled>📂 Load List</button>
+                            <button id="deleteListBtn" class="secondary-btn danger" disabled>🗑️ Delete List</button>
+                            <button id="exportListsBtn" class="secondary-btn">📤 Export All</button>
+                            <button id="importListsBtn" class="secondary-btn">📥 Import Lists</button>
+                        </div>
+                    </div>
+                    
+                    <!-- List Organization Controls -->
+                    <div class="list-organization">
+                        <div class="organization-controls">
+                            <div class="search-filter">
+                                <input type="text" id="listSearch" placeholder="Search lists..." class="list-search-input">
+                                <div class="sort-controls">
+                                    <label for="listSortBy">Sort by:</label>
+                                    <select id="listSortBy" class="list-sort-select">
+                                        <option value="updated">Last Updated</option>
+                                        <option value="name">Name</option>
+                                        <option value="created">Created Date</option>
+                                        <option value="accessed">Last Accessed</option>
+                                        <option value="items">Item Count</option>
+                                        <option value="category">Category</option>
+                                    </select>
+                                    <button id="sortOrderBtn" class="sort-order-btn" data-order="desc">↓ Desc</button>
+                                </div>
+                            </div>
+                            <div class="category-filter">
+                                <button class="category-filter-btn active" data-category="all">All Categories</button>
+                                <button class="category-filter-btn" data-category="weekly">Weekly</button>
+                                <button class="category-filter-btn" data-category="monthly">Monthly</button>
+                                <button class="category-filter-btn" data-category="party">Party</button>
+                                <button class="category-filter-btn" data-category="holiday">Holiday</button>
+                                <button class="category-filter-btn" data-category="work">Work</button>
+                                <button class="category-filter-btn" data-category="home">Home</button>
+                                <button class="category-filter-btn" data-category="travel">Travel</button>
+                                <button class="category-filter-btn" data-category="special">Special</button>
+                            </div>
+                        </div>
+                        <div class="list-stats">
+                            <span id="listStats" class="list-stats-text"></span>
+                        </div>
+                    </div>
+                    
+                    <!-- Saved Lists Display -->
+                    <div class="saved-lists">
+                        <h4>Saved Lists</h4>
+                        <div id="savedListsContainer" class="saved-lists-grid">
+                            <!-- Saved lists will be displayed here -->
+                        </div>
+                        <div id="noListsMessage" class="no-lists-message" style="display: none;">
+                            <p>No saved lists yet. Save your first list to get started!</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Templates Section -->
+                    <div class="templates-section">
+                        <h4>Quick Templates</h4>
+                        <p class="templates-description">Start with a pre-made list and customize it for your needs</p>
+                        
+                        <!-- Template Categories -->
+                        <div class="template-categories">
+                            <button class="template-category-btn active" data-category="all">All</button>
+                            <button class="template-category-btn" data-category="weekly">Weekly</button>
+                            <button class="template-category-btn" data-category="party">Party</button>
+                            <button class="template-category-btn" data-category="holiday">Holiday</button>
+                            <button class="template-category-btn" data-category="lunch">Lunch</button>
+                            <button class="template-category-btn" data-category="healthy">Healthy</button>
+                            <button class="template-category-btn" data-category="budget">Budget</button>
+                        </div>
+                        
+                        <!-- Template Search -->
+                        <div class="template-search">
+                            <input type="text" id="templateSearch" placeholder="Search templates..." class="template-search-input">
+                        </div>
+                        
+                        <!-- Templates Grid -->
+                        <div id="templatesContainer" class="templates-grid">
+                            <!-- Templates will be displayed here -->
+                        </div>
+                    </div>
+                    
+                    <!-- Import/Export Section -->
+                    <div id="importExportSection" class="import-export-section" style="display: none;">
+                        <div id="importSection" class="import-section" style="display: none;">
+                            <h4>Import Lists</h4>
+                            <textarea id="importData" placeholder="Paste JSON data here..." rows="4"></textarea>
+                            <div class="import-actions">
+                                <button id="confirmImportBtn" class="primary-btn">Import</button>
+                                <button id="cancelImportBtn" class="secondary-btn">Cancel</button>
+                            </div>
+                        </div>
+                        <div id="exportSection" class="export-section" style="display: none;">
+                            <h4>Export All Lists</h4>
+                            <textarea id="exportData" readonly rows="4"></textarea>
+                            <div class="export-actions">
+                                <button id="copyExportBtn" class="primary-btn">Copy to Clipboard</button>
+                                <button id="downloadExportBtn" class="secondary-btn">Download JSON</button>
+                                <button id="closeExportBtn" class="secondary-btn">Close</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- List Sharing Section -->
+                    <div class="list-sharing-section">
+                        <h4>Share & Import Lists</h4>
+                        <p class="sharing-description">Share your grocery lists with others or import lists shared with you</p>
+                        
+                        <!-- Share Current List -->
+                        <div class="share-current-list">
+                            <h5>Share Current List</h5>
+                            <div class="share-controls">
+                                <button id="shareCurrentListBtn" class="primary-btn" disabled>🔗 Share List</button>
+                                <div class="share-link-display" style="display: none;">
+                                    <label for="shareLink">Share this link:</label>
+                                    <div class="share-link-container">
+                                        <input type="text" id="shareLink" readonly class="share-link-input">
+                                        <button id="copyShareLinkBtn" class="secondary-btn">📋 Copy</button>
+                                    </div>
+                                    <button id="closeShareLinkBtn" class="secondary-btn">✕</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Import Shared List -->
+                        <div class="import-shared-list">
+                            <h5>Import Shared List</h5>
+                            <div class="import-shared-controls">
+                                <input type="text" id="sharedListUrl" placeholder="Paste shared list URL here..." class="shared-url-input">
+                                <input type="text" id="customListName" placeholder="Custom name (optional)" class="custom-name-input">
+                                <button id="importSharedListBtn" class="primary-btn">📥 Import List</button>
+                            </div>
+                            <div class="import-shared-status" style="display: none;">
+                                <span id="importStatusText"></span>
+                                <button id="closeImportStatusBtn" class="secondary-btn">✕</button>
+                            </div>
+                        </div>
+
+                        <!-- Shared Lists History -->
+                        <div class="shared-lists-history">
+                            <h5>Imported Lists</h5>
+                            <div id="sharedListsContainer" class="shared-lists-grid">
+                                <!-- Imported lists will be displayed here -->
+                            </div>
+                            <div id="noSharedListsMessage" class="no-shared-lists-message" style="display: none;">
+                                <p>No imported lists yet. Import a shared list to get started!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Version History Section -->
+                    <div class="version-history-section">
+                        <h4>Version History & Tracking</h4>
+                        <p class="version-description">Track changes to your lists and restore previous versions when needed</p>
+                        
+                        <!-- Current List Version Info -->
+                        <div class="current-version-info">
+                            <h5>Current List Version</h5>
+                            <div id="currentVersionDisplay" class="version-display">
+                                <p>No list loaded. Load a list to view version information.</p>
+                            </div>
+                        </div>
+
+                        <!-- Version History -->
+                        <div class="version-history">
+                            <h5>Version History</h5>
+                            <div id="versionHistoryContainer" class="version-history-container">
+                                <p>Load a list to view its version history.</p>
+                            </div>
+                        </div>
+
+                        <!-- Version Comparison -->
+                        <div class="version-comparison">
+                            <h5>Compare Versions</h5>
+                                            <div class="comparison-controls">
+                    <div class="version-select-group">
+                        <label for="compareVersion1">First Version:</label>
+                        <select id="compareVersion1" class="version-select">
+                            <option value="">Select first version...</option>
+                        </select>
+                    </div>
+                    <span class="comparison-vs">vs</span>
+                    <div class="version-select-group">
+                        <label for="compareVersion2">Second Version:</label>
+                        <select id="compareVersion2" class="version-select">
+                            <option value="">Select second version...</option>
+                        </select>
+                    </div>
+                    <button id="compareVersionsBtn" class="secondary-btn" disabled>🔍 Compare</button>
+                </div>
+                            <div id="versionComparisonResult" class="comparison-result" style="display: none;">
+                                <!-- Comparison results will be displayed here -->
+                            </div>
+                        </div>
+
+                        <!-- Version Actions -->
+                        <div class="version-actions">
+                            <h5>Version Actions</h5>
+                            <div class="action-buttons">
+                                <button id="restoreVersionBtn" class="secondary-btn" disabled>🔄 Restore Version</button>
+                                <button id="createVersionBtn" class="secondary-btn" disabled>📝 Create Version</button>
+                                <button id="cleanupVersionsBtn" class="secondary-btn">🧹 Cleanup Old Versions</button>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -54,6 +409,207 @@
                     <div class="preference-item">
                         <label for="fuelCost">Fuel Cost per Mile ($):</label>
                         <input type="number" id="fuelCost" min="0.10" max="1.00" step="0.05" value="0.15">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Substitution Preferences -->
+            <section class="substitution-section">
+                <h2>Product Substitution Settings</h2>
+                <div class="substitution-preferences">
+                    <div class="preference-item">
+                        <label for="enableSubstitutions">Enable Substitutions:</label>
+                        <input type="checkbox" id="enableSubstitutions" checked>
+                        <span class="checkbox-label-text">Allow automatic product substitutions when items are unavailable</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="maxPriceIncrease">Max Price Increase:</label>
+                        <select id="maxPriceIncrease">
+                            <option value="1.1">10%</option>
+                            <option value="1.2" selected>20%</option>
+                            <option value="1.5">50%</option>
+                            <option value="2.0">100%</option>
+                        </select>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="substitutionStrategy">Substitution Strategy:</label>
+                        <select id="substitutionStrategy">
+                            <option value="best_match" selected>Best Match (Quality)</option>
+                            <option value="lowest_price">Lowest Price</option>
+                            <option value="same_brand">Same Brand</option>
+                            <option value="same_category">Same Category</option>
+                        </select>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="showSubstitutionDetails">Show Details:</label>
+                        <input type="checkbox" id="showSubstitutionDetails" checked>
+                        <span class="checkbox-label-text">Display detailed substitution information in results</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Google Maps Integration -->
+            <section class="maps-section">
+                <h2>Google Maps Integration</h2>
+                <div class="maps-preferences">
+                    <div class="preference-item">
+                        <label for="googleMapsApiKey">API Key (Optional):</label>
+                        <input type="text" id="googleMapsApiKey" placeholder="Enter Google Maps API key for real-time routing">
+                        <span class="preference-help">Leave empty to use fallback routing calculations</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="enableRealTimeRouting">Enable Real-Time Routing:</label>
+                        <input type="checkbox" id="enableRealTimeRouting" checked>
+                        <span class="checkbox-label-text">Use Google Maps for accurate route calculations</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="includeTrafficData">Include Traffic Data:</label>
+                        <input type="checkbox" id="includeTrafficData" checked>
+                        <span class="checkbox-label-text">Consider current traffic conditions in route planning</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="validateStoreHours">Validate Store Hours:</label>
+                        <input type="checkbox" id="validateStoreHours" checked>
+                        <span class="checkbox-label-text">Ensure stores will be open during planned visit times</span>
+                    </div>
+                    
+                    <div class="preference-item">
+                        <label for="departureTime">Departure Time:</label>
+                        <input type="datetime-local" id="departureTime">
+                        <span class="preference-help">Set departure time for accurate traffic and store hours validation</span>
+                    </div>
+                </div>
+                
+                <div class="maps-status">
+                    <span class="status-label">Maps Status:</span>
+                    <span class="status-value" id="mapsStatus">Initializing...</span>
+                    <button id="testMapsBtn" class="secondary-btn">Test Integration</button>
+                </div>
+            </section>
+
+            <!-- Enhanced Cost Modeling & Performance -->
+            <section class="enhanced-cost-section">
+                <h2>Enhanced Cost Modeling & Performance</h2>
+                
+                <!-- Cost Modeling Controls -->
+                <div class="cost-modeling-controls">
+                    <h3>Cost Modeling</h3>
+                    <div class="control-group">
+                        <div class="preference-item">
+                            <label for="vehicleMPG">Vehicle MPG:</label>
+                            <input type="number" id="vehicleMPG" min="10" max="50" value="25" step="1">
+                            <span class="preference-help">Your vehicle's fuel efficiency for accurate cost calculations</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="couponCode">Coupon Code:</label>
+                            <input type="text" id="couponCode" placeholder="Enter coupon code (e.g., SAVE10)">
+                            <span class="preference-help">Apply discount codes to your shopping trip</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="loyaltyTier">Loyalty Tier:</label>
+                            <select id="loyaltyTier">
+                                <option value="bronze">Bronze</option>
+                                <option value="silver">Silver</option>
+                                <option value="gold" selected>Gold</option>
+                                <option value="platinum">Platinum</option>
+                            </select>
+                            <span class="preference-help">Your loyalty program tier for store discounts</span>
+                        </div>
+                    </div>
+                    
+                    <div class="cost-actions">
+                        <button id="testCostModelingBtn" class="secondary-btn">Test Cost Modeling</button>
+                        <button id="showCostBreakdownBtn" class="secondary-btn">Show Cost Breakdown</button>
+                    </div>
+                </div>
+                
+                <!-- Performance Controls -->
+                <div class="performance-controls">
+                    <h3>Performance & Caching</h3>
+                    <div class="control-group">
+                        <div class="preference-item">
+                            <label for="enableCaching">Enable Caching:</label>
+                            <input type="checkbox" id="enableCaching" checked>
+                            <span class="checkbox-label-text">Cache optimization results for better performance</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="enableLazyLoading">Enable Lazy Loading:</label>
+                            <input type="checkbox" id="enableLazyLoading" checked>
+                            <span class="preference-help">Load content only when needed</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="enablePerformanceMonitoring">Enable Performance Monitoring:</label>
+                            <input type="checkbox" id="enablePerformanceMonitoring" checked>
+                            <span class="checkbox-label-text">Monitor app performance and memory usage</span>
+                        </div>
+                    </div>
+                    
+                    <div class="performance-actions">
+                        <button id="testPerformanceBtn" class="secondary-btn">Test Performance</button>
+                        <button id="showPerformanceReportBtn" class="secondary-btn">Show Performance Report</button>
+                        <button id="clearCacheBtn" class="secondary-btn">Clear Cache</button>
+                    </div>
+                </div>
+                
+                <!-- Accessibility Controls -->
+                <div class="accessibility-controls">
+                    <h3>Accessibility Features</h3>
+                    <div class="control-group">
+                        <div class="preference-item">
+                            <label for="enableHighContrast">High Contrast Mode:</label>
+                            <input type="checkbox" id="enableHighContrast">
+                            <span class="checkbox-label-text">Enhanced contrast for better visibility</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="enableLargeText">Large Text Mode:</label>
+                            <input type="checkbox" id="enableLargeText">
+                            <span class="checkbox-label-text">Increase text size for better readability</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="enableReducedMotion">Reduced Motion:</label>
+                            <input type="checkbox" id="enableReducedMotion">
+                            <span class="preference-help">Reduce animations for motion sensitivity</span>
+                        </div>
+                        
+                        <div class="preference-item">
+                            <label for="enableScreenReaderMode">Screen Reader Mode:</label>
+                            <input type="checkbox" id="enableScreenReaderMode">
+                            <span class="checkbox-label-text">Enhanced screen reader support</span>
+                        </div>
+                    </div>
+                    
+                    <div class="accessibility-actions">
+                        <button id="testAccessibilityBtn" class="secondary-btn">Test Accessibility</button>
+                        <button id="showAccessibilityReportBtn" class="secondary-btn">Show Accessibility Report</button>
+                        <button id="runAccessibilityAuditBtn" class="secondary-btn">Run Accessibility Audit</button>
+                    </div>
+                </div>
+                
+                <!-- Status Display -->
+                <div class="enhanced-status">
+                    <div class="status-item">
+                        <span class="status-label">Cost Modeling:</span>
+                        <span class="status-value" id="costModelingStatus">Ready</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-label">Performance:</span>
+                        <span class="status-value" id="performanceStatus">Ready</span>
+                    </div>
+                    <div class="status-item">
+                        <span class="status-label">Accessibility:</span>
+                        <span class="status-value" id="accessibilityStatus">Ready</span>
                     </div>
                 </div>
             </section>
@@ -123,19 +679,45 @@
                     </div>
                 </div>
             </section>
-
-            <!-- Loading Indicator -->
-            <div id="loadingIndicator" class="loading" style="display: none;">
-                <div class="spinner"></div>
-                <p>Optimizing your shopping trip...</p>
-            </div>
         </main>
-
-        <footer>
-            <p>GroceryOptima MVP - Built in 10 hours 🚀</p>
-        </footer>
     </div>
 
-    <script src="script.js"></script>
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+        <div class="spinner"></div>
+        <p>Optimizing your shopping trip...</p>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/listManager.js"></script>
+    <script src="js/searchEngine.js"></script>
+                <script src="js/substitutionEngine.js"></script>
+            <script src="js/mapsIntegration.js"></script>
+            <script src="js/costModeling.js"></script>
+            <script src="js/performance.js"></script>
+            <script src="js/errorHandler.js"></script>
+            <script src="js/accessibility.js"></script>
+            <script src="script.js"></script>
+
+    <!-- Mobile Performance Monitor -->
+    <div id="mobilePerformanceMonitor" class="mobile-performance-monitor">
+        <div class="metric">
+            <span class="metric-label">Load:</span>
+            <span class="metric-value" id="loadTime">--</span>
+        </div>
+        <div class="metric">
+            <span class="metric-label">Memory:</span>
+            <span class="metric-value" id="memoryUsage">--</span>
+        </div>
+        <div class="metric">
+            <span class="metric-label">FPS:</span>
+            <span class="metric-value" id="frameRate">--</span>
+        </div>
+    </div>
+
+    <!-- Offline Indicator -->
+    <div id="offlineIndicator" class="offline-indicator">
+        <span>⚠️ You are currently offline. Some features may be limited.</span>
+    </div>
 </body>
 </html>
